@@ -1,0 +1,1 @@
+[Engineering playbook](https://github.com/Harrylepap/engineering-playbook) · texte sous licence CC BY 4.0 · une objection ? [ouvrez une issue](https://github.com/Harrylepap/engineering-playbook/issues)
